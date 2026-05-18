@@ -1,1 +1,1 @@
-aprendendo a usar o git
+aprendendo a usar o git pinto
